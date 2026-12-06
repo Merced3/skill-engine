@@ -1,6 +1,8 @@
-# Learning System (working name — rename freely)
+# Skill Engine
 
-A personal system for getting brought up to speed on anything, and staying current as it changes. One learner, one trusted interface, many verified sources.
+*(Renamed from `teaching-agent` on 2026-12-06; repo directory and Python package `teaching_agent` rename deferred to a separate clean step after doc review.)*
+
+A personal engine for growing durable, stress-tested skill in any domain — and keeping it current as domains change. One learner, one decoupled knowledge core, interchangeable learning surfaces.
 
 **The opposite of brain rot.** Feeds give you content that washes over you and leaves nothing behind. This system is built so nothing washes over you: everything you consume gets stress-tested — retrieval, application, unannounced re-testing weeks later — and only what survives the stress counts as *known*. Evidence levels are recorded honestly; fluency is never mistaken for retention. Where brain rot optimizes for time-on-feed, this optimizes for durable capability per minute of effort.
 
@@ -27,9 +29,11 @@ src/teaching_agent/  # the runtime: Discord via discord-hub, thinking via pi RPC
 tests/               # black-box tests for the routing boundary only
 ```
 
-## The runtime
+## The runtime (Discord surface)
 
-The agent runs inside the automation-harness and talks to Discord exclusively through discord-hub. Design: **pi is the teacher, the code is plumbing.** Pi runs in RPC mode with file tools, working directory = this repo, system prompt built from `docs/session-handoff.md` — so teaching behavior lives in the markdown and changes without code changes. The agent's name is a `.env` value (`TEACHING_AGENT_NAME`), never code.
+The current runtime is the **Discord surface** (async/mobile retention, voice, and audio lectures). It runs inside the automation-harness and talks to Discord exclusively through discord-hub. The **Knowledge Core** (append-only Postgres `knowledge` DB + `scripts/kb_append.py` + labeling/evidence rules) is decoupled from all surfaces so sit-down harnesses (e.g., `learnharness`) and future read-only views can share one source of truth (see `docs/proposals/multi-surface-architecture.md`).
+
+Design: **pi is the teacher, the code is plumbing.** Pi runs in RPC mode with file tools, working directory = this repo, system prompt built from `docs/session-handoff.md` — so teaching behavior lives in the markdown and changes without code changes. The agent's name is a `.env` value (`TEACHING_AGENT_NAME`), never code.
 
 ```bash
 pip install -e ../automation-harness   # sibling repo, not on PyPI

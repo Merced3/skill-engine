@@ -5,24 +5,38 @@
 > spine (`AGENTS.md`) never changes when this file does. When the goal changes, the
 > agent re-derives map priorities — nothing else is touched.
 
-## Current goal (2026-10-09)
+## Current goal (updated 2026-12-06)
 
-**Know every system I have allowed AI to build, deeply enough to understand how it
-works and how it should be built — by proxy raising my software development
-competence to where I understand systems without needing AI to explain them.**
+**Build durable, domain-agnostic skill across the disciplines needed to design and build
+real things — starting by testing a multi-disciplinary track (Software + a second
+active discipline, e.g., Electronics/Embedded or Physics/Math) rather than software
+alone.**
 
-The goal is not a job and not a credential. The goal is to become super smart:
-durable, stress-tested capability in whatever discipline I choose.
+Foundations must be canonical and project-agnostic so they can *improve* my projects or
+expose where a project's design was wrong — never treating my own projects as the
+textbook.
 
-## Future goals (queue — pull one into "current" whenever)
+The goal is not a job and not a credential. The goal is real capability: durable,
+stress-tested skill in whatever discipline I choose.
 
-- **Physics** — no map yet; on adoption, derive topic inventory from syllabi/textbook
-  TOCs, sequence by dependency + current goal.
-- **Mathematics** — same rule.
-- **Engineering: mechanical** — same rule.
-- **Engineering: electrical** — same rule.
-- *(Open-ended: add disciplines here as they occur to me. Adding a line to this list
-  costs nothing and commits to nothing.)*
+## Standing cross-cutting skill (active in all domains)
+
+- **Communication** — explaining *what* a system does, *why* it is built that way, and
+  defending trade-offs clearly and concisely. Practiced via compound reps (H12) inside
+  technical questions rather than as an isolated silo.
+
+## Interests & discipline queue (pull into "current" whenever)
+
+*This is the open inventory of domains and build areas I care about. Adding a line costs
+nothing and commits to nothing. When a discipline becomes active, derive its topic
+inventory from external sources (syllabi, textbook TOCs, standards) to surface **unknown
+unknowns** — never rely solely on what I already think to ask for.*
+
+- **Physics** — mechanics, electromagnetism, thermodynamics; derive inventory from textbook TOCs.
+- **Mathematics** — calculus, linear algebra, probability/stats; derive inventory from syllabi/TOCs.
+- **Engineering: electrical & electronics** — circuits, PCBs, electrical boards, physical firmware.
+- **Engineering: mechanical** — CAD, 3D printing, tolerances, structures, cars, airplanes.
+- **Software & systems** — distributed systems, architecture, reliability (currently active).
 
 ## Standing constraints on the agent
 

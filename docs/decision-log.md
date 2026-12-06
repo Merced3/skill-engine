@@ -836,3 +836,17 @@ UPDATE (2026-12-06 close): VERDICT — failed at delay. sd/invariant missed cold
 Hypothesis: a half-node that misses twice under ping re-teaching will not stick from a third ping re-teach; the ping format (one question, one short in-reply explanation) lacks the production reps that make the distinction durable.
 Evidence: sd/write-boundary's every-path half missed three times in a week (11-29 coached, 12-04 unanswered, 12-05 learner asked for aid) despite the same refund-script scenario being taught twice; meanwhile single coached corrections that get a production-shaped re-check DO stick (crash-window prefer-loss retained unaided at 6d, 12-04). Contrast supports the cap: corrections stick via re-check, but novel half-concepts need a lesson.
 Verdict: adopted as standing policy — two coached misses on the same material within a week → next contact is a short lesson OFFER (learner accepts or not), not another identical ping. Applies to write-boundary every-path at its ~12-09 re-check.
+
+## 2026-12-06 — Rename to `skill-engine`, decouple Knowledge Core from surfaces, and expand to multi-disciplinary testing
+
+Hypothesis:
+1. Renaming from `teaching-agent` to `skill-engine` aligns the project with its *purpose* (durable, stress-tested skill growth in any domain) rather than its first *form* (a Discord bot).
+2. Decoupling the Knowledge Core (Postgres `knowledge` DB + `scripts/kb_append.py` + evidence/recall labeling) from all surfaces lets us pair Discord (async mobile retention) with a dedicated sit-down harness (`amosblomqvist/learnharness`) for fast, visual *new* learning without rebuilding a UI from scratch (H13).
+3. Treating canonical, domain-agnostic principles as the foundation — and using the learner's own projects only as hooks/contrast (refined H8) — prevents cementing flawed project assumptions.
+4. Testing a multi-disciplinary track (adding a second domain + Communication as a standing cross-cutting skill via compound reps, H12) and explicit bridging sessions (H14) will expose blind spots ("unknown unknowns") and reduce the "slow progress / loose edge-nodes" stall.
+
+Intervention: Updated `README.md`, `docs/thesis.md`, `docs/goal.md`, and added `docs/proposals/multi-surface-architecture.md`. No code or repo/package rename yet (deferred until doc review and `learnharness` trial).
+
+Evidence: Pending. Next acceptance gate is a 1-week raw trial of `learnharness` (no custom bridge code) to test whether a sit-down surface solves the new-learning speed and motivation bottleneck.
+
+Verdict: adopted for docs; implementation gated on learner review and the 1-week `learnharness` trial.
