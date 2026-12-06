@@ -828,3 +828,11 @@ Evidence so far: two collapses in 3 days (11-16, 11-18), both naming the receipt
 Verdict: pending — judge at the ~11-20 cold re-check.
 
 UPDATE (2026-11-18 close): same-session evidence is promising but not retention. The first production attempts still collapsed into mechanism/status language. The working scaffold was: (1) data is constrained, not the constraint; (2) noun-first Every/No/at-most-one grammar; (3) uniqueness as “one key names at most one thing”; (4) one concrete violation example (two COMPLETED charges under one request ID). Learner then produced receipt uniqueness + money-safety uniqueness and connected the atomic guarded write/rowcount as the mechanism, coached. Teacher sharpening: avoid overloaded “transaction”; say COMPLETED charge for the business invariant. Verdict remains pending until the 2026-11-20 cold re-check.
+
+UPDATE (2026-12-06 close): VERDICT — failed at delay. sd/invariant missed cold at 6 days (2026-12-03, learner's own words 'tbh I do not remember'). The snapshot test + noun-first grammar did not survive a week without a rep inside ~48h. Consistent with the name-retention-window finding (reps must land inside ~48h of a win); the 11-18 lesson never got its 11-20 cold re-check on schedule, so the scaffold was never consolidated. Re-taught 12-03; re-check owed ~12-06/07, then a tighter rep schedule for this node.
+
+## 2026-12-06 — Ping re-teach cap: after two misses, escalate to a lesson offer
+
+Hypothesis: a half-node that misses twice under ping re-teaching will not stick from a third ping re-teach; the ping format (one question, one short in-reply explanation) lacks the production reps that make the distinction durable.
+Evidence: sd/write-boundary's every-path half missed three times in a week (11-29 coached, 12-04 unanswered, 12-05 learner asked for aid) despite the same refund-script scenario being taught twice; meanwhile single coached corrections that get a production-shaped re-check DO stick (crash-window prefer-loss retained unaided at 6d, 12-04). Contrast supports the cap: corrections stick via re-check, but novel half-concepts need a lesson.
+Verdict: adopted as standing policy — two coached misses on the same material within a week → next contact is a short lesson OFFER (learner accepts or not), not another identical ping. Applies to write-boundary every-path at its ~12-09 re-check.
