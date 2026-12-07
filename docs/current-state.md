@@ -24,7 +24,7 @@
 
 ### sd/invariant
 > Can state the rule a system's state must always satisfy, distinct from the mechanisms (atomicity, guarded writes) that guard it.
-- level: transferred (unaided); unaided: transferred; retention win; events: 19; last: 2026-12-03T00:00:00Z
+- level: transferred (unaided); unaided: transferred; retention win; events: 20; last: 2026-12-06T00:00:00Z
 
 ### sd/jitter
 > Can explain how randomizing retry timing breaks lockstep so a retrying crowd does not arrive in waves.
@@ -32,7 +32,7 @@
 
 ### sd/keyed-receipt
 > Can design a retry-safe operation: receipt written before the send, retry reads the receipt and returns the recorded result instead of re-executing.
-- level: transferred (unaided); unaided: transferred; retention win; events: 39; last: 2026-11-28T00:00:00Z
+- level: transferred (unaided); unaided: transferred; retention win; events: 40; last: 2026-12-07T00:00:00Z
 
 ### sd/purpose-of-tests
 > Can state what tests buy: regression detection and authorization of output (incl. AI output), not proof of correctness.
