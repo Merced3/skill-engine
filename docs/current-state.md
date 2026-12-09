@@ -20,7 +20,7 @@
 
 ### sd/idempotency
 > Can distinguish idempotency (same effect regardless of run count) from retry-safety (caller may retry blindly and still learn the result).
-- level: explained (unaided); unaided: explained; retention win; events: 15; last: 2026-11-28T00:00:00Z
+- level: explained (unaided); unaided: explained; retention win; events: 16; last: 2026-12-08T00:00:00Z
 
 ### sd/invariant
 > Can state the rule a system's state must always satisfy, distinct from the mechanisms (atomicity, guarded writes) that guard it.
