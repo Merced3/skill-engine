@@ -837,6 +837,12 @@ Hypothesis: a half-node that misses twice under ping re-teaching will not stick 
 Evidence: sd/write-boundary's every-path half missed three times in a week (11-29 coached, 12-04 unanswered, 12-05 learner asked for aid) despite the same refund-script scenario being taught twice; meanwhile single coached corrections that get a production-shaped re-check DO stick (crash-window prefer-loss retained unaided at 6d, 12-04). Contrast supports the cap: corrections stick via re-check, but novel half-concepts need a lesson.
 Verdict: adopted as standing policy — two coached misses on the same material within a week → next contact is a short lesson OFFER (learner accepts or not), not another identical ping. Applies to write-boundary every-path at its ~12-09 re-check.
 
+## 2026-12-10 — Probe style: distinction questions ("X vs Y") as default for weak seams
+
+Hypothesis: the learner's weak seam is not individual concepts but the boundary between neighbors; probing single concepts overstates retention while distinctions fade.
+Evidence: three instances in two days (learner.md, strengthened 12-07): idempotency folded into invariant (12-06), receipt written "at timeout" instead of before send (12-07), atomicity membership answered with crash-window placement logic (12-07). Single-concept pings on the same material had previously passed.
+Verdict: adopted as probe-style guidance — when re-verifying, prefer "which is which?" distinction probes over single-concept recall for nodes with known neighbors (idempotency/retry-safety, membership/placement, receipt-timing/send-order). Not a new node type; a questioning style. Also confirmed by the learner himself (12-08): on a miss, re-teach first, then re-check inside the 48h name-production window — logged in learner.md as co-owned loop logic.
+
 ## 2026-12-06 — Rename to `skill-engine`, decouple Knowledge Core from surfaces, and expand to multi-disciplinary testing
 
 Hypothesis:

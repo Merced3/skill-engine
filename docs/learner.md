@@ -24,6 +24,7 @@ Everything here is a **hypothesis about one specific mind**, to be confirmed or 
 | Discord is the learner's home surface for agents | confirmed | stated 2026-08-26; runs socratic-partner there |
 | Wants newly-learned knowledge actively stress-tested, incl. unprompted questions | confirmed | stated 2026-08-26 |
 | Treats authorities/quotes as motivation, not evidence | confirmed | corrected DHH framing unprompted |
+| Articulated the re-teach loop himself: on a retention miss, said a bare re-check is pointless without re-teaching first ('if you don't, what's the point in rechecking it at another time period cause I won't know it then') — he co-owns the loop's logic; honor re-teach-then-recheck on misses | confirmed | stated 2026-12-08 during idempotency miss |
 | Consistency over optimality: "suboptimal yet consistent beats optimal and not consistent" (gym analogy) | confirmed | stated 2026-08-26; system-level design constraint |
 | Learning must fit around work/cleaning/exercise; dedicated desk time feels high-cost | confirmed | stated 2026-08-26; motivation for audio + async channels |
 | Learns best when anchored to things he built himself | hypothesis | requested project-anchored teaching; untested until first loop |
